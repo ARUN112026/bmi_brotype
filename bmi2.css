@@ -1,0 +1,30 @@
+body{
+    background-color: blueviolet;
+}
+.container{
+    padding-top: 5%;
+    padding-bottom: 5%;
+    text-align: center;
+    margin-top: 10%;
+    margin-left: 35%;
+    margin-right: 35%;
+    border-style: solid;
+    background-color: darkolivegreen;
+    background-color: darkolivegreen;
+
+}
+h1{
+    color: antiquewhite;
+
+}
+p{
+    color: aqua;
+   
+}
+button{
+   background-color:grey
+}
+#result{
+   padding-top: 5%;
+   color: azure;
+}
